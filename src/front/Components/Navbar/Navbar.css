@@ -1,0 +1,21 @@
+.color-gold{
+    color: var(--gold);
+}
+.color-cream{
+    color:var(--cream)
+}
+.color-link{
+    color:var(--text-3)
+}
+.color-link:hover{
+    color:var(--gold)
+}
+.btn-gold{
+    color: var(--gold);
+    border: 1px solid var(--gold);
+}
+.btn-gold:hover{
+    color:var(--black);
+    background-color: var(--gold);
+    border: 1px solid var(--gold);
+}

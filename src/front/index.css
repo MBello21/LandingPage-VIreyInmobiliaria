@@ -1,0 +1,27 @@
+:root {
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "DM Sans", sans-serif;
+
+  /* Colores Virey */
+  --gold: #C9A84C;
+  --gold-dark: #A08830;
+  --gold-light: #E8D89A;
+  --black: #0F0F0F;
+  --black-2: #1A1A1A;
+  --border-dark: #2E2E2E;
+  --cream: #FAF7F2;
+  --cream-2: #F5F0E8;
+  --border: #E0D8CC;
+  --text: #1A1A1A;
+  --text-2: #4A4540;
+  --text-3: #9A9088;
+}
+
+h1,h2,h3 {
+  font-family: var(--font-display);
+  font-weight: 300;
+}
+
+p, button, label, a{
+  font-family: var(--font-body);
+}

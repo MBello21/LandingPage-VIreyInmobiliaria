@@ -1,0 +1,35 @@
+.hero-eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.hero-eyebrow::before {
+    content: '';
+    width: 32px;
+    height: 0.5px;
+    background: var(--gold);
+}
+.hero-title {
+    font-family: var(--font-display);
+    font-size: 68px;
+    font-weight: 300;
+    line-height: 1.05;
+    color: var(--text);
+    margin-bottom: 12px;
+}
+.hero-title em {
+    color:var(--gold)
+}
+.hero-subtitle {
+    font-size: 16px;
+    color: var(--gray);
+    line-height: 1.7;
+    max-width: 380px;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
