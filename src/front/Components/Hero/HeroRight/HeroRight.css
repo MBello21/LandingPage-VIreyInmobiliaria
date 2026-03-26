@@ -1,0 +1,105 @@
+.hero-right {
+    background: var(--black-2);
+    border-left: 1px solid var(--gold-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 48px;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 380px;
+}
+.form-tag{
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 28px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.form-tag::before{
+    content: '';
+    width: 20px;
+    height: 0.5px;
+    background-color: var(--gold);
+}
+.form-title {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 300;
+    color: var(--cream);
+    margin-bottom: 28px;
+    line-height: 1.2;
+}
+.field{
+    margin-bottom: 16px;
+    color: var(--cream)
+}
+.field label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gray);
+    margin-bottom: 7px;
+}
+
+.field input, .field select {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 0.5px solid var(--text-3);
+    padding: 10px 0;
+    font-size: 14px;
+    color: var(--cream);
+    font-family: var(--font-body);
+    outline: none;
+    transition: border-color .2s;
+    appearance: none;
+    -webkit-appearance: none;
+    border-radius: 0;
+}
+.field select option{
+    background-color: var(--black-2);
+    color: var(--cream);
+}
+.field input::placeholder, .field select::placeholder{
+    color:var(--text-3);
+    background-color:transparent
+}
+.field input:focus, .field select:focus{
+    border-bottom-color:var(--gold);
+    background-color: transparent;
+    color:var(--cream);
+    box-shadow:none;
+}
+.submit-btn{
+    width: 100%;
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    padding: 14px;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 8px;
+    font-family: var(--font-body);
+    font-weight: 500;
+    transition: background .2s;
+    border-radius: 0;
+}
+.submit-btn:hover{
+    background-color: var(--gold-dark);
+}
+.form-note {
+    font-size: 10px;
+    color:var(--text-3);
+    text-align: center;
+    margin-top: 14px;
+    letter-spacing: 0.05em;
+}
