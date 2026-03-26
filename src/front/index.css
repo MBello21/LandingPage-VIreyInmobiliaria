@@ -25,3 +25,15 @@ h1,h2,h3 {
 p, button, label, a{
   font-family: var(--font-body);
 }
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.hero {
+    min-height: 60vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+}
