@@ -2,7 +2,7 @@ import './HeroRight.css'
 
 export const HeroRight = () =>{
     return(
-        <div className="hero-right">
+        <div className="hero-right col-12 col-md-6">
             <div className="form-card">
                 <p className="form-tag">Contancto directo</p>
                 <div className=''>
