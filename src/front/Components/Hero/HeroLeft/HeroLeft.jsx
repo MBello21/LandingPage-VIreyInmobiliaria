@@ -1,7 +1,7 @@
 import './HeroLeft.css'
 export const HeroLeft = () =>{
     return(
-        <div className="hero-left">
+        <div className="hero-left col-12 col-md-6">
             <p className='hero-eyebrow fw-bolder'>El Puerto de santa maría · Cádiz</p>
             <h1 className='hero-title'>
                 Tu hogar

@@ -30,10 +30,6 @@ p, button, label, a{
     margin: 0;
     padding: 0;
 }
-.hero {
-    min-height: 60vh;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    position: relative;
-    overflow: hidden;
+body{
+  background-color: var(--black);
 }
