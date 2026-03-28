@@ -1,15 +1,15 @@
 export const initialStore = () =>{
     return {
-        house: ''
+        destacados:[]
     }
 }
 
 export default function storeReducer(store, action ={}){
     switch(action.type){
-        case 'set_house':
+        case 'set_destacados':
             return{
                 ...store,
-                house: action.payload
+                destacados: action.payload
             }
         default:
             throw Error('Unknow action.')

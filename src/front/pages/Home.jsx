@@ -3,10 +3,14 @@ import { HeroLeft } from "../Components/Hero/HeroLeft/HeroLeft"
 import { HeroRight } from "../Components/Hero/HeroRight/HeroRight"
 import { Services } from "../Components/InmoSevices/Services"
 import { getData } from "../Services/APIServices"
+import useGlobalReducer from "../Hooks/useGlobalReducer.js"
 
 export const Home = () =>{
+    const {store,dispatch} = useGlobalReducer()
+
+    console.log(store.destacados)
     const obtenerDatos = async()=>{
-        const response = await getData()
+        const response = await getData(dispatch)
         console.log(response);
     }
     useEffect(()=>{
